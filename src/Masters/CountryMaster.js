@@ -84,10 +84,10 @@ const CountryMaster = ({ title, subTitle }) => {
   }, [items, search]);
 
   const HeadersColumn = [
-    { headername: "", field: "visible" },
-    { headername: "ID", field: "gtcountrymastid" },
-    { headername: "Country", field: "countryname" },
-    { headername: "Active", field: "active" },
+    { headername: "", field: "visible", visible: "true" },
+    { headername: "ID", field: "gtcountrymastid", visible: "true" },
+    { headername: "Country", field: "countryname", visible: "true" },
+    { headername: "Active", field: "active", visible: "true" },
   ];
 
   const heights = "380px";

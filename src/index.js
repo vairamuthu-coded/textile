@@ -12,7 +12,7 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
-const API_URL = "http://localhost:5271/api"; //'http://192.168.101.15:82/api'; npx json-server --port 3001  --watch db.json 'https://fakestoreapi.com/products';
+const API_URL = "http://192.168.101.15:5271/api"; //'http://192.168.101.15:82/api'; npx json-server --port 3001  --watch db.json 'https://fakestoreapi.com/products';
 const localServerCart = "http://localhost:3001/productss";
 const todoListUrl = "http://localhost:3002/Items";
 const urls = "";

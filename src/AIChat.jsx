@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import axios from "axios";
 
-const AI_API = "http://localhost:5271/api/AIChat";
+const AI_API = "http://192.168.101.15:5271/api/AIChat";
 
 export default function AIChat() {
   const [message, setMessage] = useState("");

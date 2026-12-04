@@ -8,5 +8,5 @@
   "prettier.trailingComma": "all",
   "editor.wrapOnEscapedLineFeeds": false,
   "html.format.wrapLineLength": 500,
-  "chat.disableAIFeatures": true
+  "chat.disableAIFeatures": false
 }

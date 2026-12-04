@@ -7,7 +7,7 @@ import "./Dashboard.css";
 
 const Dashboard = ({ title, subTitle }) => {
   const { sidebar, newButton, setNewButton, API_URL, defaultDetails, handlepage, colorValue, foreValue, menuheader, headerdrop } = useContext(DataContext);
-  const findmenuname1 = API_URL + "/UserMasters/FindScreenName";
+  const findmenuname1 = API_URL + "/UserMaster/FindScreenName";
   const [findmenu, setFindMenu] = useState([]);
   const [fetchError, setFetchError] = useState(null);
   const [loading, setLoading] = useState(false);
@@ -21,7 +21,7 @@ const Dashboard = ({ title, subTitle }) => {
   const handlepage1 = async (index, pid) => {
     try {
       setLoading(true);
-      const res = await axios.get(`${findmenuname1}/${pid}`);
+      const res = await axios.get(`${findmenuname1}/${pid}/${defaultDetails.Compcode}/${defaultDetails.User}`);
       setFindMenu(res.data);
       setNewButton(index);
     } catch (error) {

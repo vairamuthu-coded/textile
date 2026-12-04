@@ -49,12 +49,12 @@ const StateMaster = ({ title, subTitle }) => {
   } = useContext(DataContext);
 
   const HeadersColumn = [
-    { headername: "", field: "visible" },
-    { headername: "SNo", field: "SNo" },
-    { headername: "Id", field: "gtstatemastid" },
-    { headername: "StateName", field: "statename" },
-    { headername: "CountryName", field: "country" },
-    { headername: "Active", field: "active" },
+    { headername: "", field: "visible", visible: "true" },
+    { headername: "SNo", field: "SNo", visible: "true" },
+    { headername: "Id", field: "gtstatemastid", visible: "true" },
+    { headername: "StateName", field: "statename", visible: "true" },
+    { headername: "CountryName", field: "country", visible: "true" },
+    { headername: "Active", field: "active", visible: "true" },
   ];
 
   const [searchCompCode, setSearchCompCode] = useState([]);

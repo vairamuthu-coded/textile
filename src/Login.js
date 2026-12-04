@@ -18,22 +18,6 @@ const Login = ({ defaultDetails, handleLoginSubmit, handleChange, closeWindow })
       handleLoginSubmit();
     }
   };
-  // const handleSubmit = (e) => {
-  //   e.preventDefault();
-
-  //   const nextErrors = {
-  //     Compcode: defaultDetails.Compcode?.trim() ? "" : "CompCode is required",
-  //     User: defaultDetails.User?.trim() ? "" : "User Name is required",
-  //     Pass: defaultDetails.Pass?.trim() ? "" : "Password is required",
-  //   };
-
-  //   setErrors(nextErrors);
-
-  //   const hasErrors = Object.values(nextErrors).some((message) => message);
-  //   if (!hasErrors) {
-  //     handleLoginSubmit();
-  //   }
-  // };
 
   return (
     <div className="modal bg-light " id="myModal">
